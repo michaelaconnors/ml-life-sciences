@@ -1,0 +1,82 @@
+{
+    "feature_columns": [
+        "stimulus_absolute_amplitude",
+        "vrest_negative",
+        "ri",
+        "tau",
+        "sag",
+        "threshold_i_short_square",
+        "threshold_v_short_square",
+        "peak_v_short_square",
+        "fast_trough_v_short_square",
+        "upstroke_downstroke_ratio_short_square",
+        "threshold_v_ramp",
+        "peak_v_ramp",
+        "fast_trough_v_ramp",
+        "upstroke_downstroke_ratio_ramp",
+        "ramp_missing"
+    ],
+    "numerical_columns": [
+        "stimulus_absolute_amplitude",
+        "vrest_negative",
+        "ri",
+        "tau",
+        "sag",
+        "threshold_i_short_square",
+        "threshold_v_short_square",
+        "peak_v_short_square",
+        "fast_trough_v_short_square",
+        "upstroke_downstroke_ratio_short_square",
+        "threshold_v_ramp",
+        "peak_v_ramp",
+        "fast_trough_v_ramp",
+        "upstroke_downstroke_ratio_ramp"
+    ],
+    "indicator_columns": [
+        "ramp_missing"
+    ],
+    "ramp_columns": [
+        "threshold_v_ramp",
+        "peak_v_ramp",
+        "fast_trough_v_ramp",
+        "upstroke_downstroke_ratio_ramp"
+    ],
+    "medians": {
+        "threshold_v_ramp": -33.156254,
+        "peak_v_ramp": 28.822916,
+        "fast_trough_v_ramp": -47.108337,
+        "upstroke_downstroke_ratio_ramp": 2.6641109595970183
+    },
+    "means": {
+        "stimulus_absolute_amplitude": 146.35137574716413,
+        "vrest_negative": -69.00993472884731,
+        "ri": 187.96706712324797,
+        "tau": 16.51889690148312,
+        "sag": 0.08455164241191464,
+        "threshold_i_short_square": 596.1260093860085,
+        "threshold_v_short_square": -40.50802442673366,
+        "peak_v_short_square": 30.060564557041072,
+        "fast_trough_v_short_square": -53.11132261979737,
+        "upstroke_downstroke_ratio_short_square": 2.6029909191067975,
+        "threshold_v_ramp": -32.82339462650693,
+        "peak_v_ramp": 28.438450420537773,
+        "fast_trough_v_ramp": -46.89315407006573,
+        "upstroke_downstroke_ratio_ramp": 2.690851473341928
+    },
+    "stds": {
+        "stimulus_absolute_amplitude": 100.92848868941839,
+        "vrest_negative": 6.297898634122386,
+        "ri": 86.48509209157815,
+        "tau": 8.741276153079022,
+        "sag": 0.07747081208952629,
+        "threshold_i_short_square": 285.6420258857916,
+        "threshold_v_short_square": 7.09040106928815,
+        "peak_v_short_square": 12.217170450356223,
+        "fast_trough_v_short_square": 7.772771565472108,
+        "upstroke_downstroke_ratio_short_square": 0.9008534044684144,
+        "threshold_v_ramp": 7.668665338791413,
+        "peak_v_ramp": 13.639023704314342,
+        "fast_trough_v_ramp": 8.028098000482885,
+        "upstroke_downstroke_ratio_ramp": 1.0876194694869998
+    }
+}

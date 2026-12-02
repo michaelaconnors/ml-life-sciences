@@ -1,0 +1,17 @@
+{
+    "train": {
+        "sweeps": 26616,
+        "neurons": 4112,
+        "donors": 902
+    },
+    "val": {
+        "sweeps": 5648,
+        "neurons": 881,
+        "donors": 193
+    },
+    "test": {
+        "sweeps": 5665,
+        "neurons": 861,
+        "donors": 193
+    }
+}
